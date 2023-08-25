@@ -1,0 +1,1 @@
+https://github.com/omkarcloud/stanzajs-ejabberd-example/tree/master/ejabberd.server.setup
