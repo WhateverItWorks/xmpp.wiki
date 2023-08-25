@@ -1,1 +1,11 @@
 https://github.com/omkarcloud/stanzajs-ejabberd-example/tree/master/ejabberd.server.setup
+https://github.com/tomsik68/docker-xampp
+https://hub.docker.com/r/ortuman/jackal/
+https://github.com/SaraSmiseth/prosody
+https://hub.docker.com/r/tigase/tigase-xmpp-server
+https://hub.docker.com/r/ejabberd/ecs
+https://github.com/tigase/tigase-xmpp-server-docker
+https://docs.ejabberd.im/admin/installation/#docker-image
+https://github.com/processone/ejabberd
+https://github.com/processone/ejabberd/blob/master/CONTAINER.md
+https://hub.docker.com/r/prosody/prosody/
