@@ -1,0 +1,1 @@
+This XMPP repository is a all-in-one collection to a simple installation in docker.
